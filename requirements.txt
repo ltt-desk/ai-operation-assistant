@@ -1,0 +1,18 @@
+# LangChain 核心及扩展
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+langchain-huggingface>=0.1.0
+
+# 向量数据库
+faiss-cpu>=1.8.0
+
+# 嵌入模型（HuggingFace BGE）
+sentence-transformers>=3.0.0
+
+# Web 前端
+streamlit>=1.35.0
+
+# 环境变量管理
+python-dotenv>=1.0.0

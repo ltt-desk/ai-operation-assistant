@@ -1,0 +1,39 @@
+# 环境变量（含 API 密钥，切勿提交）
+.env
+
+# FAISS 向量索引（体积大，由 build_index.py 本地生成）
+faiss_index/
+
+# Python 虚拟环境
+venv/
+env/
+.venv/
+venv_*/
+
+# 用户反馈数据
+feedback.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 分发/打包
+dist/
+build/
+*.egg-info/
+*.egg
